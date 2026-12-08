@@ -3112,12 +3112,12 @@ TICKER: NWL | PÁGINA: 5.BDD
 ,NWL,    EBIT margin %,2026,0.0029023153220481637,
 ,NWL,    EBIT margin %,2025,0.03935810810810811,
 ,NWL,    EBIT margin %,2024,0.07008246479304543,
-,NWL,Interest expense/ Income (introducir en negativo si es un ingreso) ,2028,35.903030436762755,EUR
+,NWL,Interest expense/ Income (introducir en negativo si es un ingreso) ,2028,35.90300418067345,EUR
 ,NWL,Interest expense/ Income (introducir en negativo si es un ingreso) ,2027,30.689999999999998,EUR
 ,NWL,Interest expense/ Income (introducir en negativo si es un ingreso) ,2026,30.666666666666668,EUR
 ,NWL,Interest expense/ Income (introducir en negativo si es un ingreso) ,2025,20,EUR
 ,NWL,Interest expense/ Income (introducir en negativo si es un ingreso) ,2024,30.2,EUR
-,NWL,Net income per share ( EPS ),2028,3.1470929800018923,EUR
+,NWL,Net income per share ( EPS ),2028,3.1470934612549075,EUR
 ,NWL,Net income per share ( EPS ),2027,1.4308169822421486,EUR
 ,NWL,Net income per share ( EPS ),2026,-0.39902606244093103,EUR
 ,NWL,Net income per share ( EPS ),2025,1.4160465116279068,EUR
@@ -3127,43 +3127,43 @@ TICKER: NWL | PÁGINA: 5.BDD
 ,NWL,Fully diluted shares  (millions),2026,41.618,EUR
 ,NWL,Fully diluted shares  (millions),2025,43,EUR
 ,NWL,Fully diluted shares  (millions),2024,43.88,EUR
-,NWL,Flujo de caja libre,2028,156.35590746275545,EUR
-,NWL,Flujo de caja libre,2027,63.8187076634634,EUR
-,NWL,Flujo de caja libre,2026,33.861527146666646,EUR
+,NWL,Flujo de caja libre,2028,156.35687816982596,EUR
+,NWL,Flujo de caja libre,2027,63.81958286644014,EUR
+,NWL,Flujo de caja libre,2026,33.86233909333333,EUR
 ,NWL,Flujo de caja libre,2025,-49.61,EUR
 ,NWL,Flujo de caja libre,2024,95.1,EUR
-,NWL,Flujo de caja libre por accion,2028,3.9258604408720754,EUR
-,NWL,Flujo de caja libre por accion,2027,1.5671575958250974,EUR
-,NWL,Flujo de caja libre por accion,2026,0.8136269678184114,EUR
+,NWL,Flujo de caja libre por accion,2028,3.9258848138589975,EUR
+,NWL,Flujo de caja libre por accion,2027,1.5671790876578704,EUR
+,NWL,Flujo de caja libre por accion,2026,0.8136464773255161,EUR
 ,NWL,Flujo de caja libre por accion,2025,-1.1537209302325582,EUR
 ,NWL,Flujo de caja libre por accion,2024,2.1672743846855056,EUR
-,NWL,ROE ( net income / equity ),2028,0.1367433265741565,
+,NWL,ROE ( net income / equity ),2028,0.13674334462551807,
 ,NWL,ROE ( net income / equity ),2027,0.07138178625077067,
 ,NWL,ROE ( net income / equity ),2026,-0.0212090251170711,
 ,NWL,ROE ( net income / equity ),2025,0.07575267479472506,
 ,NWL,ROE ( net income / equity ),2024,0.4691818181818182,
-,NWL,ROCE con goodwill( EBIT / Capital empleado),2028,0.14363161916839953,
-,NWL,ROCE con goodwill( EBIT / Capital empleado),2027,0.08872399227227859,
+,NWL,ROCE con goodwill( EBIT / Capital empleado),2028,0.14363178700877896,
+,NWL,ROCE con goodwill( EBIT / Capital empleado),2027,0.08872404762637293,
 ,NWL,ROCE con goodwill( EBIT / Capital empleado),2026,0.014823549229343888,
 ,NWL,ROCE con goodwill( EBIT / Capital empleado),2025,0.11583971363229592,
 ,NWL,ROCE con goodwill( EBIT / Capital empleado),2024,0.2829115764979639,
-,NWL,Deuda neta /EBITDA,2028,1.2213264436702342,EUR
-,NWL,Deuda neta /EBITDA,2027,1.3255177991711564,EUR
+,NWL,Deuda neta /EBITDA,2028,1.2213229573307425,EUR
+,NWL,Deuda neta /EBITDA,2027,1.3255158213340812,EUR
 ,NWL,Deuda neta /EBITDA,2026,1.1520706686930091,EUR
 ,NWL,Deuda neta /EBITDA,2025,0.8412499999999999,EUR
 ,NWL,Deuda neta /EBITDA,2024,2.0135135135135136,EUR
 ,NWL,NTM P/E,2026,21.228790657521106,EUR
-,NWL,Free cashflow yield,2026,0.029141367042206708,
+,NWL,Free cashflow yield,2026,0.029142065806787822,
 ,NWL,TSR 12M en %,2026,43%,
 ,NWL,PEG ratio,2026,0.94,EUR
 ,NWL,Stock price,2026,27.92,EUR
 ,NWL,% of CAPEX/CFO,2026,78.19,EUR
 ,NWL,% of CAPEX/CFO,2025,134.12,EUR
 ,NWL,% of CAPEX/CFO,2024,19.48,EUR
-,NWL,3 YEARS CAGR  by PER,2026,0.1690582267051859,
-,NWL,3 YEARS CAGR  by  P/FCF,2026,0.22477957636373036,
-,NWL,3 YEARS CAGR by EV/EBITDAaL,2026,0.3664768828803613,
-,NWL,3 YEARS CAGR  by EV/EBIT,2026,0.08292633210754574,
+,NWL,3 YEARS CAGR  by PER,2026,0.16905761572235223,
+,NWL,3 YEARS CAGR  by  P/FCF,2026,0.22478108925837215,
+,NWL,3 YEARS CAGR by EV/EBITDAaL,2026,0.3664769477180019,
+,NWL,3 YEARS CAGR  by EV/EBIT,2026,0.08292776429642812,
 
 
 ==================================================
