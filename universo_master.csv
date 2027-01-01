@@ -2149,13 +2149,13 @@ TICKER: PLX | PÁGINA: 5.BDD
 ,PLX,Interest expense/ Income (introducir en negativo si es un ingreso) ,2026,6,EUR
 ,PLX,Interest expense/ Income (introducir en negativo si es un ingreso) ,2025,17,EUR
 ,PLX,Interest expense/ Income (introducir en negativo si es un ingreso) ,2024,20,EUR
-,PLX,Net income per share ( EPS ),2028,#N/A,EUR
-,PLX,Net income per share ( EPS ),2027,#N/A,EUR
+,PLX,Net income per share ( EPS ),2028,1.4931171494474578,EUR
+,PLX,Net income per share ( EPS ),2027,1.2974782648195353,EUR
 ,PLX,Net income per share ( EPS ),2026,1.6388888888888888,EUR
 ,PLX,Net income per share ( EPS ),2025,1.3586206896551725,EUR
 ,PLX,Net income per share ( EPS ),2024,0.9047619047619048,EUR
-,PLX,Fully diluted shares  (millions),2028,#N/A,EUR
-,PLX,Fully diluted shares  (millions),2027,#N/A,EUR
+,PLX,Fully diluted shares  (millions),2028,140.11653410947713,EUR
+,PLX,Fully diluted shares  (millions),2027,142.13186070261438,EUR
 ,PLX,Fully diluted shares  (millions),2026,144,EUR
 ,PLX,Fully diluted shares  (millions),2025,145,EUR
 ,PLX,Fully diluted shares  (millions),2024,147,EUR
@@ -2164,8 +2164,8 @@ TICKER: PLX | PÁGINA: 5.BDD
 ,PLX,Flujo de caja libre,2026,321,EUR
 ,PLX,Flujo de caja libre,2025,396,EUR
 ,PLX,Flujo de caja libre,2024,372,EUR
-,PLX,Flujo de caja libre por accion,2028,#N/A,EUR
-,PLX,Flujo de caja libre por accion,2027,#N/A,EUR
+,PLX,Flujo de caja libre por accion,2028,1.5324594014881263,EUR
+,PLX,Flujo de caja libre por accion,2027,1.5454874010240796,EUR
 ,PLX,Flujo de caja libre por accion,2026,2.2291666666666665,EUR
 ,PLX,Flujo de caja libre por accion,2025,2.731034482758621,EUR
 ,PLX,Flujo de caja libre por accion,2024,2.5306122448979593,EUR
@@ -2184,18 +2184,18 @@ TICKER: PLX | PÁGINA: 5.BDD
 ,PLX,Deuda neta /EBITDA,2026,1.4938524590163935,EUR
 ,PLX,Deuda neta /EBITDA,2025,1.5286624203821657,EUR
 ,PLX,Deuda neta /EBITDA,2024,1.6744186046511629,EUR
-,PLX,NTM P/E,2026,#N/A,EUR
-,PLX,Free cashflow yield,2026,#N/A,EUR
-,PLX,TSR 12M en %,2026,#N/A,EUR
-,PLX,PEG ratio,2026,#N/A,EUR
-,PLX,Stock price,2026,#N/A,EUR
+,PLX,NTM P/E,2026,8.977517332998081,EUR
+,PLX,Free cashflow yield,2026,0.18212145969498908,
+,PLX,TSR 12M en %,2026,-6%,
+,PLX,PEG ratio,2026,0.43,EUR
+,PLX,Stock price,2026,12.24,EUR
 ,PLX,% of CAPEX/CFO,2026,23.57,EUR
 ,PLX,% of CAPEX/CFO,2025,19.84,EUR
 ,PLX,% of CAPEX/CFO,2024,23.77,EUR
-,PLX,3 YEARS CAGR  by PER,2026,#N/A,EUR
-,PLX,3 YEARS CAGR  by  P/FCF,2026,#N/A,EUR
-,PLX,3 YEARS CAGR by EV/EBITDA,2026,#N/A,EUR
-,PLX,3 YEARS CAGR  by EV/EBIT,2026,#N/A,EUR
+,PLX,3 YEARS CAGR  by PER,2026,0.2108358975521094,
+,PLX,3 YEARS CAGR  by  P/FCF,2026,0.22093320053764454,
+,PLX,3 YEARS CAGR by EV/EBITDA,2026,0.15051742257460243,
+,PLX,3 YEARS CAGR  by EV/EBIT,2026,0.1637687515450128,
 
 
 ==================================================
